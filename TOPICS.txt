@@ -1,0 +1,17 @@
+sands-of-salzaar-trainer
+salzaar-trainer
+sands-of-salzaar
+infinite-hp
+infinite-hp-mp
+saved-profiles
+quick-restore
+comparison-view
+backup-list
+search-filter
+sands-of-salzaar-windows
+sands-of-salzaar-tool
+sands-of-salzaar-save-editor
+sands-of-salzaar-config-editor
+sands
+salzaar
+trainer

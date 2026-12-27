@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shellbureaucratarbor.github.io/sands-of-salzaar-trainer/sitemap.xml
